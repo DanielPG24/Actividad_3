@@ -16,26 +16,28 @@ public class CCuenta {
   protected String nombre;
     private String cuenta;
     private double saldo;
-    private double tipoInterÃ©s;
+    private double tipoInterés;
 
   
     public CCuenta ()
     {
     }
+    
    /**
     * 
     * @param nom Nombre del titular de la cuenta
-    * @param cue
-    * @param sal
-    * @param tipo 
+    * @param cue Numero de cuenta
+    * @param sal Saldo inicial
+    * @param tipo Interes que tenga la accion
     */
     public CCuenta (String nom, String cue, double sal, double tipo)
     {
         nombre =nom;
         cuenta=cue;
         saldo=sal;
-        tipoInterÃ©s=tipo;
+        tipoInterés=tipo;
     }
+    
   /**
    * 
    * @param nom 
@@ -44,19 +46,30 @@ public class CCuenta {
     {
         nombre=nom;
     }
-   
+    
+  /**
+   * 
+   * @return Devuelve el nombre del titular de la cuenta 
+   */
     public String obtenerNombre()
     {
         return nombre;
     }
-
     
+  /**
+   * 
+   * @return Devuelve el saldo inicial de la cuenta 
+   */
      public double estado ()
     {
         return saldo;
     }
 
-    
+  /**
+   * 
+   * @param cantidad Es la cantidad que se desea ingresar
+   * @throws Exception Indica que no se puede ingresar una cantidad negativa
+   */    
     public void ingresar(double cantidad) throws Exception
     {
         if (cantidad<0){
@@ -64,7 +77,11 @@ public class CCuenta {
         setSaldo(saldo + cantidad);
     }
 
-   
+  /**
+  * 
+  * @param cantidad Es la cantidad que se desea retirar
+  * @throws Exception Indica que no se puede retirar una cantidad negativa o que no hay suficiente saldo
+  */ 
     public void retirar (double cantidad) throws Exception
     {
         if (cantidad < 0){
@@ -73,7 +90,11 @@ public class CCuenta {
             throw new Exception ("No se hay suficiente saldo");}
         setSaldo(saldo - cantidad);
     }
-    
+   
+    /**
+   * 
+   * @return Devuelve el numero de cuenta 
+   */   
     public String obtenerCuenta ()
     {
         return cuenta;
@@ -89,13 +110,16 @@ public class CCuenta {
     this.saldo = saldo;
   }
 
- 
-  public double getTipoInterÃ©s() {
-    return tipoInterÃ©s;
+   /**
+   * 
+   * @return Devuelve el tipo de interes de la accion 
+   */
+  public double getTipoInterés() {
+    return tipoInterés;
   }
 
   
-  public void setTipoInterÃ©s(double tipoInterÃ©s) {
-    this.tipoInterÃ©s = tipoInterÃ©s;
+  public void setTipoInterés(double tipoInterés) {
+    this.tipoInterés = tipoInterés;
   }
 }
