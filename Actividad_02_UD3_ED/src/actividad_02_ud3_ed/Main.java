@@ -22,6 +22,7 @@ public class Main {
         double saldoActual;
         int opcion=0;
         cuenta1 = new CCuenta("Juan LÃ³pez","1000-2365-85-123456789",2500,0);
+        /*Aquí usamos un DO para crear un bucle del menu*/
         do{
             try {
                 System.out.println("MENÃš DE OPERACIONES");
@@ -64,6 +65,7 @@ public class Main {
         saldoActual = cuenta1.estado();
         System.out.println("El saldo actual es"+ saldoActual );
     }
+    /*Hacemos una condición por anidamiento para definir errores o procedimientos*/
     public static void operativa_cuenta(CCuenta cuenta1, float cantidad,int opcion){
         if(opcion==2){
             try 
