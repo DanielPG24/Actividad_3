@@ -38,10 +38,10 @@ public class CCuenta {
         tipoInterés=tipo;
     }
     
-  /**
-   * 
-   * @param nom 
-   */
+    /**
+     * 
+     * @param nom Asigna a nom como nombre
+     */
     public void asignarNombre(String nom)
     {
         nombre=nom;
@@ -100,12 +100,18 @@ public class CCuenta {
         return cuenta;
     }
 
-  
+/**
+ * 
+ * @param cuenta Establece la cuenta que se va a usar
+ */
   public void setCuenta(String cuenta) {
     this.cuenta = cuenta;
   }
 
-  
+  /**
+   * 
+   * @param saldo Establece el saldo inicial de la cuenta
+   */
   public void setSaldo(double saldo) {
     this.saldo = saldo;
   }
@@ -118,7 +124,10 @@ public class CCuenta {
     return tipoInterés;
   }
 
-  
+ /**
+  * 
+  * @param tipoInterés Establece el tipo de interes que recibe tras realizar las acciones
+  */ 
   public void setTipoInterés(double tipoInterés) {
     this.tipoInterés = tipoInterés;
   }
